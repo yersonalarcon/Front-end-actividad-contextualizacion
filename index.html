@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reseñas de Películas - ¡Tu Próximo Estreno!</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="css/estilos.css">
+    
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">🎬 Movie Critic</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Últimos Estrenos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Mis Favoritas</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+
+        <div class="row mb-4 align-items-center">
+            
+            <div class="col-12 col-md-8">
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar por título, actor o director..." aria-label="Search">
+                    <button class="btn btn-primary" type="submit">Buscar</button>
+                </form>
+            </div>
+
+            <div class="col-12 col-md-4 mt-3 mt-md-0 d-flex justify-content-md-end">
+                <select class="form-select w-auto me-2" aria-label="Filtro por Género">
+                    <option selected>Filtrar por Género</option>
+                    <option value="1">Acción</option>
+                    <option value="2">Comedia</option>
+                    <option value="3">Drama</option>
+                    <option value="4">Ciencia Ficción</option>
+                </select>
+                <select class="form-select w-auto" aria-label="Ordenar por">
+                    <option selected>Ordenar por Fecha</option>
+                    <option value="1">Más Recientes</option>
+                    <option value="2">Más Antiguas</option>
+                </select>
+            </div>
+        </div>
+        
+        <hr>
+
+        <h2 class="mb-4">Últimas Reseñas</h2>
+        
+        <div class="row">
+            
+            <div class="col-12 col-sm-6 col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="/images/super.jpg" class="card-img-top poster-img" alt="Póster de la Película 1">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Superman</h5>
+                        <p class="card-text">La película nos presenta a Clark Kent en su etapa adulta, equilibrando su vida como reportero del Daily Planet en Metrópolis con su debut como Superman. El héroe se ve rápidamente envuelto en un conflicto global al detener una invasión, lo que lo pone en la mira del Gobierno de EE. UU. y, más peligrosamente, del brillante multimillonario Lex Luthor. Luthor desata a Ultraman (una amenaza disfrazada que trabaja para él) y al equipo de La Ingeniera, obligando a Superman a luchar por su supervivencia y la verdad, mientras busca la conexión con su herencia kryptoniana a través de su fiel perro Krypto y la Fortaleza de la Soledad.</p>
+                        <p class="card-text mt-auto"><small class="text-muted">Fecha de Estreno: 10 de julio de 2025 </small></p>
+                        <a href="/details-movies/detalle-superman.html" class="btn btn-outline-primary">Ver Reseña Completa</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="/images/los 4.jpg" class="card-img-top poster-img" alt="Póster de la Película 2">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Los 4 Fantásticos: primeros pasos</h5>
+                        <p class="card-text">Ambientada en un fascinante mundo retrofuturista inspirado en los años 60, Los 4 Fantásticos: Primeros Pasos presenta a Reed Richards, Sue Storm, Johnny Storm y Ben Grimm ya establecidos como héroes públicos tras obtener sus poderes. La calma en la vida de la "Primera Familia de Marvel" se rompe con una amenaza de escala cósmica: Galactus, el devorador de planetas. La situación se vuelve intensamente personal cuando Galactus exige un precio terrible para perdonar a la Tierra: el hijo recién nacido de Reed y Sue, Franklin. El equipo debe usar toda su inteligencia y poderes para escapar de Galactus y de Silver Surfer, en una misión desesperada por salvar a su familia y su mundo</p>
+                        <p class="card-text mt-auto"><small class="text-muted">Fecha de Estreno: 24 de julio de 2025</small></p>
+                        <a href="/details-movies/detalle-fantasticos.html" class="btn btn-outline-primary">Ver Reseña Completa</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-12 col-sm-6 col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="/images/conju.jpg" class="card-img-top poster-img" alt="Póster de la Película 3">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">El conjuro 4: Los ultimos ritos</h5>
+                        <p class="card-text">Ed y Lorraine Warren regresan para lo que se anuncia como su "último caso". Los reconocidos investigadores paranormales de la vida real se enfrentan a un nuevo y aterrador caso que involucra a una familia (posiblemente los Smurl, basándose en la historia real) cuyo hogar es asediado por una presencia sobrenatural. La investigación no solo se centra en el terror de la casa, sino que también revela más detalles sobre la propia historia familiar de los Warren y el constante acoso de entidades malignas hacia su hija, Judy, quien ha heredado los dones de su madre. El enfrentamiento final los obliga a usar todos los "últimos ritos" y recursos posibles para contener una entidad demoníaca principal que controla a otras tres.</p>
+                        <p class="card-text mt-auto"><small class="text-muted">Fecha de Estreno:  5 de septiembre de 2025</small></p>
+                        <a href="/details-movies/detalle-conjuro.html" class="btn btn-outline-primary">Ver Reseña Completa</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="/images/kimetsu.jpg" class="card-img-top poster-img" alt="Póster de la Película 4">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kimetsu no Yaiba: Mugen-jō-hen</h5>
+                        <p class="card-text">La película Kimetsu no Yaiba: Mugen-jō-hen (Arco del Castillo Infinito) marca el inicio del clímax en la guerra entre el Cuerpo de Cazadores de Demonios y su archienemigo, Muzan Kibutsuji. Tras caer en una trampa masiva, Tanjiro y la totalidad de los Pilares son teletransportados al Castillo del Infinito, el bastión extradimensional de los demonios, bajo el control de la demonio biwa, Nakime. El campo de batalla se enciende en una serie de enfrentamientos mortales y simultáneos contra las Doce Lunas Demoníacas restantes (principalmente las Lunas Crecientes/Superiores) en una lucha desesperada para derrotar a Muzan de una vez por todas.</p>
+                        <p class="card-text mt-auto"><small class="text-muted">Fecha de Estreno: 11 de septiembre de 2025</small></p>
+                        <a href="/details-movies/detalle-kimetsu.html" class="btn btn-outline-primary">Ver Reseña Completa</a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2025 Movie Critic | Proyecto Web</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
